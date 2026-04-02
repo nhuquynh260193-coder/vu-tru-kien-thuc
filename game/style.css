@@ -1,0 +1,55 @@
+body { background: #0a0c14; color: #fff; font-family: 'Segoe UI', sans-serif; display: flex; justify-content: center; padding: 20px; }
+.container { width: 450px; background: #161b22; padding: 20px; border-radius: 20px; border: 1px solid #30363d; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+.header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+h1 { font-size: 1.5rem; color: #58a6ff; margin: 0; }
+.sector { background: #0d1117; padding: 15px; border-radius: 12px; margin-bottom: 20px; border: 1px solid #30363d; }
+.card-hidden { width: 120px; height: 160px; background: #21262d; border: 2px dashed #484f58; margin: 15px auto; display: flex; align-items: center; justify-content: center; border-radius: 10px; font-weight: bold; text-align: center; padding: 10px; }
+button { background: #238636; color: white; border: none; padding: 10px 20px; border-radius: 6px; cursor: pointer; font-weight: 600; width: 100%; }
+button:hover { background: #2ea043; }
+.btn-reset { width: auto; background: #da3633; font-size: 12px; }
+.action-row { display: flex; align-items: center; justify-content: center; gap: 20px; margin: 15px 0; }
+#dice-val { font-size: 3rem; color: #f0883e; font-weight: bold; }
+.event-buttons { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+.btn-event { background: #30363d; font-size: 11px; padding: 10px 5px; }
+.btn-star { border-bottom: 3px solid #f1c40f; }
+.btn-meteor { border-bottom: 3px solid #e74c3c; }
+/* Modal */
+.modal { display: none; position: fixed; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.8); justify-content: center; align-items: center; z-index: 100; }
+.modal-content { background: #161b22; padding: 25px; border-radius: 15px; width: 85%; border: 1px solid #58a6ff; text-align: center; }
+.hidden-ans { display: none; margin-top: 15px; color: #7ee787; font-weight: bold; }
+.modal-btns { display: flex; gap: 10px; margin-top: 20px; }
+#role-list {
+    background: #0d1117;
+    padding: 10px;
+    border-radius: 8px;
+    border-left: 4px solid #f1c40f;
+    font-family: monospace;
+}
+.card-hidden {
+    position: relative; /* Để tên thẻ đè lên ảnh */
+    width: 150px;
+    height: 210px;
+    margin: 15px auto;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #222;
+}
+
+#card-name-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.7); /* Nền đen mờ cho chữ dễ đọc */
+    color: #00f2ff;
+    padding: 8px 0;
+    font-size: 14px;
+    font-weight: bold;
+    display: none; /* Mặc định ẩn, chỉ hiện khi lật thẻ */
+}
+.card-hidden img {
+    width: 100%;        /* Chiều rộng bằng khung cha */
+    height: 100%;       /* Chiều cao bằng khung cha */
+    object-fit: cover;  /* Quan trọng: Ảnh sẽ phủ kín khung mà không bị méo */
+    display: block;     /* Loại bỏ khoảng trống thừa phía dưới ảnh */
+}

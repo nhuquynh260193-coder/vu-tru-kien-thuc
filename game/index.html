@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Trạm Điều Hành Vũ Trụ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 VŨ TRỤ KIẾN THỨC</h1>
+            <button onclick="location.reload()" class="btn-reset">🔄 Ván mới</button>
+        </div>
+
+       <div class="sector">
+    <h3>1. Cấp phát thẻ vai trò</h3>
+    <div id="card-display" class="card-hidden">
+        <img src="./mặt sau.jpg" id="card-img" style="width: 100%; height: 100%; object-fit: cover; border-radius: 8px;">
+        <div id="card-name-overlay"></div> </div>
+    <p id="card-instruction">Nhấn nút để bốc thẻ.</p>
+    <button id="draw-btn" onclick="distributeCard()">RÚT THẺ BÍ MẬT</button>
+</div>
+
+        <div class="sector">
+            <h3>2. Điều hành lượt chơi</h3>
+            <div class="action-row">
+                <button class="btn-dice" onclick="rollDice()">🎲 Tung Xúc Xắc</button>
+                <div id="dice-val">0</div>
+            </div>
+
+            <div class="event-buttons">
+                <button class="btn-event" onclick="showQuestion()">🪐 Hành Tinh</button>
+                <button class="btn-event btn-star" onclick="getReward()">⭐ Ngôi Sao</button>
+                <button class="btn-event btn-meteor" onclick="getPenalty()">☄️ Thiên Thạch</button>
+            </div>
+        </div>
+
+        <div id="modal" class="modal">
+            <div class="modal-content">
+                <h2 id="q-category">LĨNH VỰC</h2>
+                <p id="q-text">Câu hỏi đang tải...</p>
+                <div id="q-answer" class="hidden-ans">ĐÁP ÁN: <span>...</span></div>
+                <div class="modal-btns">
+                    <button id="btn-show-ans" onclick="showAnswer()">Xem đáp án</button>
+                    <button onclick="closeModal()" style="background: #555;">Đóng</button>
+                </div>
+            </div>
+        </div>
+        <div class="sector" id="summary-sector" style="border-color: #f1c40f;">
+    <h3>3. Kết thúc & Đối soát</h3>
+    <button onclick="revealAllRoles()" style="background: #f1c40f; color: black;">LẬT TẨY VAI TRÒ</button>
+    <div id="role-list" class="hidden-ans" style="text-align: left; margin-top: 15px; line-height: 1.8;">
+        </div>
+</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
